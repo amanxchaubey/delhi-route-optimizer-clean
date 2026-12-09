@@ -71,7 +71,7 @@ export default function FareCalculator({ selectedRoute }) {
     return (
       <section
         id="fare-calculator"
-        className="bg-[#020617] border border-gray-800 rounded-2xl p-8"
+        className="bg-[#191c1b] border border-gray-800 rounded-2xl p-8"
       >
         <div className="text-center py-8">
           <h3 className="text-xl font-bold text-white mb-2">Fare Calculator</h3>
@@ -84,7 +84,7 @@ export default function FareCalculator({ selectedRoute }) {
   return (
     <section
       id="fare-calculator"
-      className="bg-[#020617] border border-gray-800 rounded-2xl p-6 md:p-8 shadow-xl"
+      className="bg-[#191c1b] border border-gray-800 rounded-2xl p-6 md:p-8 shadow-xl"
     >
       {/* Header */}
       <div className="flex items-center justify-between mb-6">

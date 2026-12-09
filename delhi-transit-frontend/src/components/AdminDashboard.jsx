@@ -226,9 +226,9 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
   const dateStr = now.toLocaleDateString('en-IN', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' });
 
   return (
-    <div className="min-h-screen bg-[#020617] text-gray-100 font-sans selection:bg-blue-500/30 selection:text-white">
+    <div className="min-h-screen bg-[#191c1b] text-gray-100 font-sans selection:bg-blue-500/30 selection:text-white">
       {/* Top bar */}
-      <div className="bg-[#0f172a]/60 backdrop-blur-2xl border-b border-white/5 px-8 py-5 flex items-center justify-between sticky top-0 z-50 shadow-2xl shadow-black/20">
+      <div className="bg-[#272c28]/60 backdrop-blur-2xl border-b border-white/5 px-8 py-5 flex items-center justify-between sticky top-0 z-50 shadow-2xl shadow-black/20">
         <div className="flex items-center gap-5">
           <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-xl shadow-xl shadow-blue-500/20 relative group overflow-hidden">
             <div className="absolute inset-0 bg-white/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
@@ -249,7 +249,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
             <span className="text-[10px] font-bold text-blue-400 tracking-widest">Live Syncing</span>
           </div>
-          <button onClick={onClose} className="px-5 py-2.5 text-xs font-bold bg-[#020617] border border-gray-800 hover:border-blue-500/50 hover:text-white rounded-xl transition-all cursor-pointer shadow-lg active:scale-95">
+          <button onClick={onClose} className="px-5 py-2.5 text-xs font-bold bg-[#191c1b] border border-gray-800 hover:border-blue-500/50 hover:text-white rounded-xl transition-all cursor-pointer shadow-lg active:scale-95">
             <i className="fas fa-chevron-left mr-2"></i> Exit Terminal
           </button>
           {user && (
@@ -306,7 +306,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
 
         {/* Live Feed Banner */}
         {liveFeed.length > 0 && (
-          <div className="bg-[#0f172a]/30 backdrop-blur-sm border border-white/5 rounded-[1.5rem] p-6 shadow-xl relative overflow-hidden">
+          <div className="bg-[#272c28]/30 backdrop-blur-sm border border-white/5 rounded-[1.5rem] p-6 shadow-xl relative overflow-hidden">
             <div className="absolute top-0 right-0 p-4 opacity-5">
               <i className="fas fa-satellite fa-5x text-blue-500"></i>
             </div>
@@ -337,7 +337,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
 
         {/* KPI Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
             <div className="flex items-center justify-between mb-4">
               <div className="w-12 h-12 rounded-2xl bg-blue-600/10 flex items-center justify-center text-blue-500 text-xl border border-blue-500/20 shadow-lg shadow-blue-500/5 group-hover:scale-110 transition-transform">
                 <i className="fas fa-file-alt"></i>
@@ -348,7 +348,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
             <p className="text-[10px] font-bold text-gray-500 tracking-[0.2em] mt-1">Intelligence Logs</p>
           </div>
 
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
             <div className="flex items-center justify-between mb-4">
               <div className="w-12 h-12 rounded-2xl bg-red-600/10 flex items-center justify-center text-red-500 text-xl border border-red-500/20 shadow-lg shadow-red-500/5 group-hover:scale-110 transition-transform">
                 <i className="fas fa-exclamation-circle"></i>
@@ -359,7 +359,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
             <p className="text-[10px] font-bold text-gray-500 tracking-[0.2em] mt-1">Negativity Index</p>
           </div>
 
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
             <div className="flex items-center justify-between mb-4">
               <div className="w-12 h-12 rounded-2xl bg-orange-600/10 flex items-center justify-center text-orange-500 text-xl border border-orange-500/20 shadow-lg shadow-orange-500/5 group-hover:scale-110 transition-transform">
                 <i className="fas fa-bolt"></i>
@@ -370,7 +370,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
             <p className="text-[10px] font-bold text-gray-500 tracking-[0.2em] mt-1">Avg Severity Level</p>
           </div>
 
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] hover:border-blue-500/30 transition-all shadow-xl group">
             <div className="flex items-center justify-between mb-4">
               <div className="w-12 h-12 rounded-2xl bg-purple-600/10 flex items-center justify-center text-purple-500 text-xl border border-purple-500/20 shadow-lg shadow-purple-500/5 group-hover:scale-110 transition-transform">
                 <i className="fas fa-star"></i>
@@ -383,28 +383,28 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
         </div>
 
         {/* Filters and Search */}
-        <div className="flex flex-wrap items-center justify-between gap-6 bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-2xl">
+        <div className="flex flex-wrap items-center justify-between gap-6 bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-2xl">
           <div className="flex flex-wrap items-center gap-4">
             <h4 className="text-[10px] font-bold text-gray-500 tracking-widest mr-2">Filter Matrix:</h4>
 
-            <select value={timeRange} onChange={e => { setTimeRange(e.target.value); setCurrentPage(1); }} className="bg-[#020617] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
+            <select value={timeRange} onChange={e => { setTimeRange(e.target.value); setCurrentPage(1); }} className="bg-[#191c1b] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
               <option value="24h">Chronology: 24H</option>
               <option value="3d">Chronology: 72H</option>
               <option value="7d">Chronology: 168H</option>
               <option value="30d">Chronology: 720H</option>
             </select>
 
-            <select value={filterCategory} onChange={e => { setFilterCategory(e.target.value); setCurrentPage(1); }} className="bg-[#020617] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
+            <select value={filterCategory} onChange={e => { setFilterCategory(e.target.value); setCurrentPage(1); }} className="bg-[#191c1b] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
               <option value="All">Scope: Universal</option>
               {ALL_CATEGORIES.map(c => <option key={c} value={c}>{c}</option>)}
             </select>
 
-            <select value={filterLine} onChange={e => { setFilterLine(e.target.value); setCurrentPage(1); }} className="bg-[#020617] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
+            <select value={filterLine} onChange={e => { setFilterLine(e.target.value); setCurrentPage(1); }} className="bg-[#191c1b] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
               <option value="All">Vector: All Lines</option>
               {LINES.map(l => <option key={l} value={l}>{l}</option>)}
             </select>
 
-            <select value={filterSentiment} onChange={e => { setFilterSentiment(e.target.value); setCurrentPage(1); }} className="bg-[#020617] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
+            <select value={filterSentiment} onChange={e => { setFilterSentiment(e.target.value); setCurrentPage(1); }} className="bg-[#191c1b] border border-gray-800 rounded-xl px-4 py-2 text-[10px] font-bold tracking-widest text-white focus:outline-none focus:border-blue-500/50 transition-all cursor-pointer">
               <option value="All">Polarity: All</option>
               {SENTIMENTS.map(s => <option key={s} value={s}>{s}</option>)}
             </select>
@@ -416,14 +416,14 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
               placeholder="Search intelligence logs..."
               value={searchQuery}
               onChange={(e) => { setSearchQuery(e.target.value); setCurrentPage(1); }}
-              className="w-full pl-11 pr-4 py-3 bg-[#020617] border border-gray-800 rounded-2xl text-[10px] font-bold tracking-widest text-white placeholder-gray-600 focus:outline-none focus:border-blue-500/50 transition-all"
+              className="w-full pl-11 pr-4 py-3 bg-[#191c1b] border border-gray-800 rounded-2xl text-[10px] font-bold tracking-widest text-white placeholder-gray-600 focus:outline-none focus:border-blue-500/50 transition-all"
             />
           </div>
         </div>
 
         {/* Charts Section */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
             <h3 className="text-[10px] font-bold text-white tracking-[0.25em] mb-6 flex items-center gap-3">
               <i className="fas fa-list-ul text-blue-500"></i> Domain Analysis
             </h3>
@@ -432,13 +432,13 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
                 <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.03)" horizontal={false} />
                 <XAxis type="number" hide />
                 <YAxis dataKey="name" type="category" width={85} tick={{ fill: '#94a3b8', fontSize: 9, fontWeight: 'bold' }} axisLine={false} tickLine={false} />
-                <Tooltip contentStyle={{ backgroundColor: '#0f172a', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem', padding: '10px' }} itemStyle={{ color: '#fff', fontSize: '10px', fontWeight: 'bold' }} />
+                <Tooltip contentStyle={{ backgroundColor: '#272c28', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem', padding: '10px' }} itemStyle={{ color: '#fff', fontSize: '10px', fontWeight: 'bold' }} />
                 <Bar dataKey="value" fill="#3b82f6" radius={[0, 10, 10, 0]} barSize={12} />
               </BarChart>
             </ResponsiveContainer>
           </div>
 
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
             <h3 className="text-[10px] font-bold text-white tracking-[0.25em] mb-6 flex items-center gap-3">
               <i className="fas fa-chart-pie text-indigo-500"></i> Satisfaction Mix
             </h3>
@@ -447,13 +447,13 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
                 <Pie data={sentimentData} cx="50%" cy="50%" innerRadius={50} outerRadius={80} paddingAngle={6} dataKey="value" stroke="none">
                   {sentimentData.map(e => <Cell key={e.name} fill={SC[e.name]} />)}
                 </Pie>
-                <Tooltip contentStyle={{ backgroundColor: '#0f172a', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem', padding: '10px' }} />
+                <Tooltip contentStyle={{ backgroundColor: '#272c28', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem', padding: '10px' }} />
                 <Legend iconType="circle" wrapperStyle={{ fontSize: '9px', fontWeight: 'bold', paddingTop: '10px' }} />
               </PieChart>
             </ResponsiveContainer>
           </div>
 
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
             <h3 className="text-[10px] font-bold text-white tracking-[0.25em] mb-6 flex items-center gap-3">
               <i className="fas fa-network-wired text-cyan-500"></i> Vector Distribution
             </h3>
@@ -462,7 +462,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
                 <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.03)" vertical={false} />
                 <XAxis dataKey="name" tick={{ fill: '#94a3b8', fontSize: 8, fontWeight: 'bold' }} axisLine={false} tickLine={false} />
                 <YAxis hide />
-                <Tooltip contentStyle={{ backgroundColor: '#0f172a', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem', padding: '10px' }} />
+                <Tooltip contentStyle={{ backgroundColor: '#272c28', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem', padding: '10px' }} />
                 <Bar dataKey="value" radius={[6, 6, 0, 0]} barSize={15}>
                   {lineData.map((e, i) => <Cell key={i} fill={e.fill} />)}
                 </Bar>
@@ -473,7 +473,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
 
         {/* Trends Row */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
             <h3 className="text-[10px] font-bold text-white tracking-[0.25em] mb-6 flex items-center gap-3">
               <i className="fas fa-chart-line text-blue-500"></i> Temporal Intensity Metrics
             </h3>
@@ -486,7 +486,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
                 <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.03)" vertical={false} />
                 <XAxis dataKey="day" tick={{ fill: '#94a3b8', fontSize: 8, fontWeight: 'bold' }} axisLine={false} tickLine={false} />
                 <YAxis tick={{ fill: '#64748b', fontSize: 9 }} axisLine={false} tickLine={false} />
-                <Tooltip contentStyle={{ backgroundColor: '#0f172a', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem' }} />
+                <Tooltip contentStyle={{ backgroundColor: '#272c28', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '1rem' }} />
                 <Legend iconType="circle" wrapperStyle={{ fontSize: '9px', fontWeight: 'bold' }} />
                 <Area type="monotone" dataKey="Negative" stackId="1" stroke="#ef4444" strokeWidth={3} fill="url(#negTrend)" />
                 <Area type="monotone" dataKey="Neutral" stackId="1" stroke="#eab308" strokeWidth={2} fill="transparent" />
@@ -495,7 +495,7 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
             </ResponsiveContainer>
           </div>
 
-          <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
+          <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 p-6 rounded-[1.5rem] shadow-xl relative overflow-hidden group">
             <h3 className="text-[10px] font-bold text-white tracking-[0.25em] mb-6 flex items-center gap-3">
               <i className="fas fa-fire text-red-500"></i> Operational Hotspots
             </h3>
@@ -519,16 +519,16 @@ export default function AdminDashboard({ onClose, user, onLogout }) {
         </div>
 
         {/* Feedback Inventory */}
-        <div className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 rounded-[2rem] overflow-hidden shadow-2xl">
+        <div className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 rounded-[2rem] overflow-hidden shadow-2xl">
           <div className="px-8 py-6 border-b border-white/5 flex items-center justify-between bg-white/[0.02]">
             <h3 className="text-[10px] font-bold text-white tracking-[0.25em]">Intelligence Inventory</h3>
             <div className="flex items-center gap-4 text-[10px] font-bold tracking-widest text-gray-500">
               Entry Cluster: <span className="text-blue-500">{currentPage}</span> / <span className="text-blue-500">{totalPages || 1}</span>
               <div className="flex items-center gap-2 ml-4">
-                <button onClick={() => setCurrentPage(p => Math.max(1, p - 1))} disabled={currentPage === 1} className="w-8 h-8 flex items-center justify-center bg-[#020617] text-white rounded-lg border border-white/10 hover:border-blue-500/50 disabled:opacity-20 transition-all cursor-pointer shadow-lg active:scale-95">
+                <button onClick={() => setCurrentPage(p => Math.max(1, p - 1))} disabled={currentPage === 1} className="w-8 h-8 flex items-center justify-center bg-[#191c1b] text-white rounded-lg border border-white/10 hover:border-blue-500/50 disabled:opacity-20 transition-all cursor-pointer shadow-lg active:scale-95">
                   <i className="fas fa-chevron-left"></i>
                 </button>
-                <button onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))} disabled={currentPage >= totalPages} className="w-8 h-8 flex items-center justify-center bg-[#020617] text-white rounded-lg border border-white/10 hover:border-blue-500/50 disabled:opacity-20 transition-all cursor-pointer shadow-lg active:scale-95">
+                <button onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))} disabled={currentPage >= totalPages} className="w-8 h-8 flex items-center justify-center bg-[#191c1b] text-white rounded-lg border border-white/10 hover:border-blue-500/50 disabled:opacity-20 transition-all cursor-pointer shadow-lg active:scale-95">
                   <i className="fas fa-chevron-right"></i>
                 </button>
               </div>

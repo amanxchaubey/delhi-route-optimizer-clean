@@ -37,7 +37,7 @@ export default function MetroLines({ onSelectLine, activeLineId }) {
         </div>
 
         {/* Category Switcher */}
-        <div className="flex p-1 bg-[#020617] border border-gray-800 rounded-2xl w-fit">
+        <div className="flex p-1 bg-[#191c1b] border border-gray-800 rounded-2xl w-fit">
           <button
             onClick={() => setActiveTab('metro')}
             className={`px-6 py-2.5 rounded-xl text-sm font-bold transition-all flex items-center gap-2 cursor-pointer
@@ -60,20 +60,20 @@ export default function MetroLines({ onSelectLine, activeLineId }) {
 
         {/* METRO CONTAINER */}
         {activeTab === 'metro' && (
-          <div className="bg-[#020617]/50 backdrop-blur-xl border border-white/5 rounded-3xl shadow-2xl overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-500">
+          <div className="bg-[#191c1b]/50 backdrop-blur-xl border border-white/5 rounded-3xl shadow-2xl overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-500">
             <div className="px-8 py-6 border-b border-white/5 bg-gradient-to-r from-blue-600/10 to-transparent flex items-center justify-between">
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-2xl bg-blue-600/20 flex items-center justify-center text-xl text-blue-400 border border-blue-500/20 shadow-lg">
                   <i className="fas fa-train"></i>
                 </div>
                 <div>
-                  <h4 className="font-bold text-white text-lg">Integrated Metro System</h4>
+                  <h4 className="font-bold text-white text-lg">Metro lines</h4>
                   <p className="text-xs text-gray-500">{metroLines.length} Heavy Rail Lines • Operates 06:00 – 23:00</p>
                 </div>
               </div>
               <div className="hidden sm:block text-right">
-                <p className="text-[10px] font-bold text-gray-500 tracking-widest uppercase">Network Scan</p>
-                <p className="text-xs text-blue-400 font-bold">100% Operational</p>
+                <p className="text-[10px] font-bold text-gray-500 tracking-widest uppercase">Metro network</p>
+                <p className="text-xs text-blue-400 font-bold">Explore stations</p>
               </div>
             </div>
 
@@ -130,7 +130,7 @@ export default function MetroLines({ onSelectLine, activeLineId }) {
 
         {/* BUS CONTAINER */}
         {activeTab === 'bus' && (
-          <div className="bg-[#020617]/50 backdrop-blur-xl border border-white/5 rounded-3xl shadow-2xl overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-500">
+          <div className="bg-[#191c1b]/50 backdrop-blur-xl border border-white/5 rounded-3xl shadow-2xl overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-500">
             <div className="px-8 py-6 border-b border-white/5 bg-gradient-to-r from-orange-600/10 to-transparent flex items-center justify-between">
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-2xl bg-orange-600/20 flex items-center justify-center text-xl text-orange-400 border border-orange-500/20 shadow-lg">

@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect, useRef, useMemo } from 'react';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { MapContainer, TileLayer, Polyline, Marker, Popup, ZoomControl, CircleMarker } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
@@ -983,10 +983,10 @@ const MetroMap = ({
                      transition-all cursor-pointer border
                      ${mapOpen
               ? 'bg-red-500/10 border-red-500/30 text-red-400 hover:bg-red-500/20'
-              : 'bg-gradient-to-r from-blue-600 to-indigo-600 border-transparent text-white hover:from-blue-500 hover:to-indigo-500 shadow-xl shadow-blue-500/20 active:scale-95'}`}
+              : 'bg-[#bd4727] border-transparent text-white hover:bg-[#a43c20]'}`}
         >
           <i className={`fas ${mapOpen ? 'fa-times' : 'fa-map-marked-alt'}`}></i>
-          {mapOpen ? 'Close System Map' : 'Launch Network Intelligence'}
+          {mapOpen ? 'Close route map' : 'Explore the route map'}
         </button>
       </div>
 
@@ -1002,7 +1002,7 @@ const MetroMap = ({
               >
                 <div className="flex items-center gap-3 text-white">
                   <i className="fas fa-route text-lg"></i>
-                  <span className="font-black text-xs uppercase tracking-[0.2em] font-display italic">Network Intelligence</span>
+                  <span className="font-black text-xs uppercase tracking-[0.2em] font-display italic">Delhi route map</span>
                 </div>
                 <i className={`fas fa-chevron-up text-white/70 transition-transform duration-500 ${plannerExpanded ? '' : 'rotate-180'}`}></i>
               </div>
@@ -1119,7 +1119,7 @@ const MetroMap = ({
                         disabled={loading}
                         className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-black py-4 px-4 rounded-2xl text-xs uppercase tracking-widest transition-all shadow-xl shadow-blue-500/20 disabled:opacity-50 active:scale-95 border border-white/10"
                       >
-                        {loading ? 'CALCULATING...' : 'SHOW OPTIMAL VECTOR'}
+                        {loading ? 'CALCULATING...' : 'Find route'}
                       </button>
                   </div>
                 </div>
@@ -1355,7 +1355,7 @@ const MetroMap = ({
                         <div className="p-2 min-w-[140px]">
                           <h3 className="text-[10px] font-black text-amber-600 uppercase tracking-widest mb-1 flex items-center gap-1.5"><i className="fas fa-exchange-alt text-xs"></i> Transfer Node</h3>
                           <p className="font-black text-gray-800 uppercase tracking-tighter text-sm">{step.name}</p>
-                          <p className="text-[10px] text-gray-500 font-bold uppercase tracking-widest mt-0.5">Vector Shift: {step.lineName}</p>
+                          <p className="text-[10px] text-gray-500 font-bold uppercase tracking-widest mt-0.5">Change at: {step.lineName}</p>
                         </div>
                       </Popup>
                     </Marker>

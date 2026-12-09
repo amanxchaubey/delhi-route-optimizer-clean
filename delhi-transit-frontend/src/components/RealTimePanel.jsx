@@ -115,11 +115,11 @@ export default function RealTimePanel({ isOpen, onClose }) {
       <div className="fixed inset-0 bg-black/50 backdrop-blur-sm z-[998]" onClick={onClose} />
 
       {/* Panel */}
-      <div className="fixed right-0 top-0 h-full w-full max-w-[480px] bg-[#020617]/80 backdrop-blur-2xl border-l border-white/10 z-[999] flex flex-col overflow-hidden shadow-2xl"
+      <div className="fixed right-0 top-0 h-full w-full max-w-[480px] bg-[#191c1b]/80 backdrop-blur-2xl border-l border-white/10 z-[999] flex flex-col overflow-hidden shadow-2xl"
         style={{ animation: 'slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1)' }}
       >
         {/* Header */}
-        <div className="bg-[#0f172a]/80 backdrop-blur-md p-6 border-b border-white/5 flex-shrink-0 relative overflow-hidden group">
+        <div className="bg-[#272c28]/80 backdrop-blur-md p-6 border-b border-white/5 flex-shrink-0 relative overflow-hidden group">
           {/* Subtle glow effect */}
           <div className="absolute -top-10 -right-10 w-40 h-40 bg-blue-500/10 blur-3xl rounded-full"></div>
 
@@ -175,7 +175,7 @@ export default function RealTimePanel({ isOpen, onClose }) {
           </div>
 
           {/* Tabs */}
-          <div className="flex gap-2 mt-6 p-1 bg-[#020617] rounded-2xl border border-white/5">
+          <div className="flex gap-2 mt-6 p-1 bg-[#191c1b] rounded-2xl border border-white/5">
             <button
               onClick={() => setTab('metro')}
               className={`flex-1 py-2.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center justify-center gap-2 ${tab === 'metro' ? 'bg-blue-600 text-white shadow-lg shadow-blue-500/20' : 'text-gray-500 hover:text-gray-300'
@@ -211,7 +211,7 @@ export default function RealTimePanel({ isOpen, onClose }) {
               )}
 
               {metroData.map((station, i) => (
-                <div key={i} className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 rounded-2xl p-5 hover:border-blue-500/30 transition-all group">
+                <div key={i} className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 rounded-2xl p-5 hover:border-blue-500/30 transition-all group">
                   {/* Station Header */}
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-3">
@@ -269,7 +269,7 @@ export default function RealTimePanel({ isOpen, onClose }) {
           {tab === 'bus' && (
             <>
               {busData.map((bus, i) => (
-                <div key={i} className="bg-[#0f172a]/40 backdrop-blur-sm border border-white/5 rounded-2xl p-5 hover:border-blue-500/30 transition-all group">
+                <div key={i} className="bg-[#272c28]/40 backdrop-blur-sm border border-white/5 rounded-2xl p-5 hover:border-blue-500/30 transition-all group">
                   {/* Bus Header */}
                   <div className="flex items-center justify-between mb-5">
                     <div className="flex items-center gap-4">
@@ -294,15 +294,15 @@ export default function RealTimePanel({ isOpen, onClose }) {
 
                   {/* ETA & Details */}
                   <div className="grid grid-cols-3 gap-3">
-                    <div className="bg-[#020617]/40 border border-white/5 rounded-xl p-3 text-center">
+                    <div className="bg-[#191c1b]/40 border border-white/5 rounded-xl p-3 text-center">
                       <p className="text-lg font-black text-white italic tracking-tighter">{bus.eta}<span className="text-[10px] text-gray-500 uppercase not-italic ml-1">min</span></p>
                       <p className="text-[9px] font-bold text-gray-500 uppercase tracking-widest mt-1">Arrival</p>
                     </div>
-                    <div className="bg-[#020617]/40 border border-white/5 rounded-xl p-3 text-center">
+                    <div className="bg-[#191c1b]/40 border border-white/5 rounded-xl p-3 text-center">
                       <p className="text-lg font-black italic tracking-tighter" style={{ color: bus.occupancy > 70 ? '#EF4444' : bus.occupancy > 40 ? '#F97316' : '#22C55E' }}>{bus.occupancy}%</p>
                       <p className="text-[9px] font-bold text-gray-400 uppercase tracking-widest mt-1">Load</p>
                     </div>
-                    <div className="bg-[#020617]/40 border border-white/5 rounded-xl p-3 text-center flex flex-col items-center justify-center">
+                    <div className="bg-[#191c1b]/40 border border-white/5 rounded-xl p-3 text-center flex flex-col items-center justify-center">
                       <div className={`text-sm ${bus.isPeak ? 'text-orange-500' : 'text-blue-500'}`}>
                         <i className={`fas ${bus.isPeak ? 'fa-fire' : 'fa-check-double'}`}></i>
                       </div>
@@ -316,7 +316,7 @@ export default function RealTimePanel({ isOpen, onClose }) {
                       <span className="text-[9px] font-black text-gray-600 uppercase tracking-widest">Route Progress</span>
                       <span className="text-[10px] font-black italic" style={{ color: bus.statusColor }}>{100 - bus.eta * 2}% Complete</span>
                     </div>
-                    <div className="w-full bg-[#020617] rounded-full h-1.5 p-0.5 border border-white/5">
+                    <div className="w-full bg-[#191c1b] rounded-full h-1.5 p-0.5 border border-white/5">
                       <div className="h-full rounded-full transition-all duration-1000"
                         style={{ width: `${Math.max(10, 100 - bus.eta * 2)}%`, backgroundColor: bus.statusColor, boxShadow: `0 0 10px ${bus.statusColor}40` }}>
                       </div>
@@ -329,7 +329,7 @@ export default function RealTimePanel({ isOpen, onClose }) {
         </div>
 
         {/* Footer */}
-        <div className="flex-shrink-0 p-3 border-t border-white/10 bg-[#0f1728]">
+        <div className="flex-shrink-0 p-3 border-t border-white/10 bg-[#272c28]">
           <p className="text-[10px] text-gray-500 text-center">
             Data refreshes every 30 seconds • {metroData.length + busData.length} services tracked • Simulated data for demo
           </p>
