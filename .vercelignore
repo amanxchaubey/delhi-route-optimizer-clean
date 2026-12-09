@@ -1,0 +1,4 @@
+delhi-transit-backend/
+**/node_modules/
+**/dist/
+**/.env*
