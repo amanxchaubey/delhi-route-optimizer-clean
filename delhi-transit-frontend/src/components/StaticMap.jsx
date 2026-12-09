@@ -7,7 +7,7 @@ export default function StaticMap({ onClose }) {
 
     return (
         <div className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 md:p-8">
-            <div className="relative w-full max-w-6xl max-h-full bg-[#020617] rounded-3xl border border-white/10 shadow-2xl flex flex-col overflow-hidden animate-in fade-in zoom-in duration-300">
+            <div className="relative w-full max-w-6xl max-h-full bg-[#191c1b] rounded-3xl border border-white/10 shadow-2xl flex flex-col overflow-hidden animate-in fade-in zoom-in duration-300">
 
                 {/* Header */}
                 <div className="flex justify-between items-center p-6 border-b border-white/10">

@@ -26,7 +26,7 @@ export default function CookieConsent() {
   return (
     <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-4xl">
       <div
-        className="bg-[#020617] border border-gray-800 rounded-xl p-4 md:p-5
+        className="bg-[#191c1b] border border-gray-800 rounded-xl p-4 md:p-5
                    shadow-[0_0_30px_rgba(0,0,0,0.8)]"
       >
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">

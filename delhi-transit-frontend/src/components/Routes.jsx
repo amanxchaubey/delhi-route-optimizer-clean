@@ -104,7 +104,7 @@ export default function Routes({ selectedRoute, onSelectRoute, onRoutesLoaded })
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value)}
-            className="bg-[#020617] border border-gray-700 text-gray-200 p-2 rounded-lg"
+            className="bg-[#191c1b] border border-gray-700 text-gray-200 p-2 rounded-lg"
           >
             <option value="Fastest">Fastest</option>
             <option value="Cheapest">Cheapest</option>
@@ -121,7 +121,7 @@ export default function Routes({ selectedRoute, onSelectRoute, onRoutesLoaded })
           return (
             <div
               key={route._id}
-              className={`bg-[#020617] border border-gray-800 rounded-xl p-6 shadow-lg transition-all ${isSelected
+              className={`bg-[#191c1b] border border-gray-800 rounded-xl p-6 shadow-lg transition-all ${isSelected
                   ? "ring-2 ring-blue-500 shadow-[0_0_30px_rgba(59,130,246,0.6)]"
                   : ""
                 }`}
@@ -171,11 +171,11 @@ export default function Routes({ selectedRoute, onSelectRoute, onRoutesLoaded })
                 onClick={() => onSelectRoute(route)}
                 className={`w-full py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] transition-all flex items-center justify-center gap-2 ${isSelected
                     ? "bg-blue-600 text-white shadow-lg shadow-blue-500/20"
-                    : "bg-[#0f172a] text-gray-400 hover:bg-gray-800 border border-white/5 cursor-pointer"
+                    : "bg-[#272c28] text-gray-400 hover:bg-gray-800 border border-white/5 cursor-pointer"
                   }`}
               >
                 <i className={`fas ${isSelected ? 'fa-check-circle' : 'fa-plus-circle'}`}></i>
-                {isSelected ? "ACTIVE" : "SELECT VECTOR"}
+                {isSelected ? "ACTIVE" : "Select route"}
               </button>
             </div>
           );

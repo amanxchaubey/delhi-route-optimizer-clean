@@ -1,133 +1,55 @@
 import { useState } from "react";
-
+import { ArrowUpRight, Menu, X, TrainFront } from "lucide-react";
 export default function Header({ onAdminClick, onMetroMapClick }) {
   const [open, setOpen] = useState(false);
-
-  const scrollTo = (id) => {
+  const go = (id) => {
     setOpen(false);
-    document.getElementById(id)?.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
-
   return (
-    <header className="bg-[#020617] border-b border-gray-800 sticky top-0 z-50">
-      <nav className="container mx-auto px-4 py-4">
-        <div className="flex justify-between items-center">
-
-          {/* LOGO */}
-          <div
-            className="flex items-center gap-3 cursor-pointer"
-            onClick={() => scrollTo("home")}
-          >
-            {/* SVG LOGO */}
-            <div
-              className="w-10 h-10 rounded-lg flex items-center justify-center
-                         bg-gradient-to-br from-blue-600 to-cyan-400
-                         shadow-[0_0_25px_rgba(59,130,246,0.8)]"
-            >
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                {/* Route Nodes */}
-                <circle cx="5" cy="12" r="2" fill="white" />
-                <circle cx="19" cy="5" r="2" fill="white" />
-                <circle cx="19" cy="19" r="2" fill="white" />
-
-                {/* Connections */}
-                <path
-                  d="M7 12 L17 6 M7 12 L17 18"
-                  stroke="white"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                />
-              </svg>
-            </div>
-
-            {/* TEXT */}
-            <div>
-              <h1 className="text-lg font-bold text-gray-100 tracking-wide">
-                Delhi Route Optimizer
-              </h1>
-              <p className="text-xs text-gray-400">
-                Smart Metro + Bus Routing
-              </p>
-            </div>
-          </div>
-
-          {/* DESKTOP NAV */}
-          <div className="hidden md:flex items-center gap-6 text-sm">
-            <button onClick={() => scrollTo("home")} className="nav-dark">
-              Home
-            </button>
-            <button onClick={() => scrollTo("features")} className="nav-dark">
-              Features
-            </button>
-            <button onClick={onMetroMapClick} className="nav-dark">
-              Metro Map
-            </button>
-            <button onClick={() => scrollTo("transit-network")} className="nav-dark">
-              Routes
-            </button>
-
-            <button
-              onClick={onAdminClick}
-              className="px-6 py-2 rounded-lg text-white
-                         bg-blue-600 hover:bg-blue-500 transition
-                         shadow-[0_0_15px_rgba(59,130,246,0.7)] cursor-pointer"
-            >
-              Admin
-            </button>
-          </div>
-
-          {/* MOBILE BUTTON */}
+    <header className="site-header">
+      <nav className="page-width header-inner" aria-label="Main navigation">
+        <button className="brand" onClick={() => go("home")}>
+          <span className="brand-mark">
+            <TrainFront size={23} />
+          </span>
+          <span>
+            Delhi Route
+            <span className="brand-subtitle">METRO & BUS JOURNEY PLANNER</span>
+          </span>
+        </button>
+        <button
+          className="menu-toggle"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+        >
+          {open ? <X /> : <Menu />}
+        </button>
+        <div className={`header-links ${open ? "is-open" : ""}`}>
+          <button onClick={() => go("route-search")}>Plan a journey</button>
           <button
-            className="md:hidden text-gray-300 text-2xl"
-            onClick={() => setOpen(!open)}
+            onClick={() => {
+              setOpen(false);
+              onMetroMapClick();
+            }}
           >
-            <i className="fas fa-bars"></i>
+            Metro map
+          </button>
+          <button onClick={() => go("transit-network")}>
+            Explore the network
+          </button>
+          <button
+            className="account-link"
+            onClick={() => {
+              setOpen(false);
+              onAdminClick();
+            }}
+          >
+            Account <ArrowUpRight size={16} />
           </button>
         </div>
-
-        {/* MOBILE MENU */}
-        {open && (
-          <div className="md:hidden mt-4 bg-[#020617] border border-gray-800 rounded-xl p-4 space-y-3">
-            {[
-              ["Home", "home"],
-              ["Features", "features"],
-              ["Metro Map", "onMetroMapClick"],
-              ["Routes", "transit-network"],
-              ["Fare Calculator", "fare-calculator"],
-            ].map(([label, id]) => (
-              <button
-                key={id}
-                onClick={label === "Metro Map" ? onMetroMapClick : () => scrollTo(id)}
-                className="block w-full text-left text-gray-300
-                           hover:text-blue-400 transition"
-              >
-                {label}
-              </button>
-            ))}
-          </div>
-        )}
       </nav>
-
-      {/* NAV BUTTON STYLE */}
-      <style>{`
-        .nav-dark {
-          color: #9ca3af;
-          transition: all 0.2s ease;
-        }
-        .nav-dark:hover {
-          color: #60a5fa;
-          text-shadow: 0 0 10px rgba(96,165,250,0.8);
-        }
-      `}</style>
     </header>
   );
 }

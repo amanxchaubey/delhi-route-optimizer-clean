@@ -126,7 +126,7 @@ function App() {
   // Minimal UI for OAuth popup fallback
   if (new URLSearchParams(window.location.search).get('isPopup') === 'true') {
     return (
-      <div className="min-h-screen bg-[#0b0f19] flex items-center justify-center text-white p-6 text-center">
+      <div className="min-h-screen bg-[#202421] flex items-center justify-center text-white p-6 text-center">
         <div className="max-w-sm w-full bg-slate-900/50 backdrop-blur-xl p-8 rounded-3xl border border-white/10 shadow-2xl">
           <div className="w-16 h-16 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-emerald-500/30">
             <i className="fas fa-check text-emerald-500 text-2xl"></i>
@@ -198,7 +198,7 @@ function App() {
   if (showAdmin) {
     if (!isAuthenticated) {
       return (
-        <div className="min-h-screen bg-[#0b0f19] flex items-center justify-center p-6">
+        <div className="min-h-screen bg-[#202421] flex items-center justify-center p-6">
           <div className="w-full max-w-md">
             <AdminLogin onBack={() => setShowAdmin(false)} />
           </div>
@@ -251,7 +251,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0b0f19] text-gray-100">
+    <div className="transit-app min-h-screen bg-[#202421] text-gray-100">
       <Header
         onAdminClick={() => requireAuth(() => setShowAdmin(true))}
         onMetroMapClick={() => setShowStaticMap(true)}
@@ -269,14 +269,14 @@ function App() {
         searchError={searchError}
       />
 
-      <main className="container mx-auto px-4 py-12 space-y-16">
+      <main className="page-width main-content space-y-16">
         {/* Route Search Result Summary */}
         {searchedRoute && (
           <div className="bg-gradient-to-r from-blue-900/50 to-purple-900/50 border border-blue-700/50 rounded-2xl p-6 shadow-lg">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
               <div>
                 <h3 className="text-xl font-black text-white mb-1 uppercase tracking-tight flex items-center gap-2">
-                  <i className="fas fa-route"></i> Optimal Route Identified
+                  <i className="fas fa-route"></i> Your journey
                 </h3>
                 <p className="text-gray-300">
                   {searchedRoute.from.name} → {searchedRoute.to.name}
@@ -695,7 +695,7 @@ function App() {
               >
                 ×
               </button>
-              <div className="bg-[#0f172a] border border-gray-700 rounded-2xl p-2 shadow-2xl shadow-blue-500/10">
+              <div className="bg-[#272c28] border border-gray-700 rounded-2xl p-2 shadow-2xl shadow-blue-500/10">
                 <div className="text-center py-3">
                   <p className="text-sm text-gray-400">Please log in to use this feature</p>
                 </div>
